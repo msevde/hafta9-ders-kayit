@@ -29,7 +29,7 @@ def test_missing_token_fails_closed(monkeypatch):
 
 def test_catalog_and_version(client):
     assert client.get('/api/courses').json['courses'][0]['capacity'] == 2
-    assert client.get('/version').json == {"version": "1.0.0", "commit": "test-commit"}
+    assert client.get('/version').json == {"version": "1.1.0", "commit": "test-commit"}
 
 
 @pytest.mark.parametrize('path', ['/', '/healthz', '/readyz', '/static/app.js', '/static/style.css'])
