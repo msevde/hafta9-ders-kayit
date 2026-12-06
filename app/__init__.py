@@ -18,7 +18,7 @@ def create_app(test_config=None):
     app.config.update(
         MAX_CONTENT_LENGTH=4096,
         API_TOKEN=os.environ.get("API_TOKEN", ""),
-        APP_VERSION=os.environ.get("APP_VERSION", "1.0.0"),
+        APP_VERSION=os.environ.get("APP_VERSION", "1.1.0"),
         SOURCE_COMMIT=os.environ.get("SOURCE_COMMIT", "local"),
         COURSE_BANNER=os.environ.get("COURSE_BANNER", "Hafta 9 Ders Kayıt Hizmeti"),
     )
